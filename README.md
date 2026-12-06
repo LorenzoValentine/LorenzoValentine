@@ -115,21 +115,21 @@ Sunday                   215 commits         ░░░░░░░░░░░�
 🕑︎ Time Zone: Australia/Sydney
 
 💬 Programming Languages: 
-TypeScript               18 hrs 22 mins      ███████████░░░░░░░░░░░░░░   45.60 % 
-Other                    17 hrs 9 mins       ███████████░░░░░░░░░░░░░░   42.59 % 
-Python                   3 hrs 56 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.77 % 
+TypeScript               18 hrs 22 mins      ███████████░░░░░░░░░░░░░░   45.38 % 
+Other                    17 hrs 21 mins      ███████████░░░░░░░░░░░░░░   42.87 % 
+Python                   3 hrs 56 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.72 % 
 Bash                     34 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.43 % 
 SQL                      12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.51 % 
 
 🔥 Editors: 
-Codex Vscode             19 hrs 48 mins      ████████████░░░░░░░░░░░░░   49.18 % 
-VS Code                  11 hrs 39 mins      ███████░░░░░░░░░░░░░░░░░░   28.95 % 
-Typora                   4 hrs 28 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.10 % 
-Antigravity Desktop      4 hrs 6 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.20 % 
-LMStudio                 13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.57 % 
+Codex Vscode             19 hrs 48 mins      ████████████░░░░░░░░░░░░░   48.94 % 
+VS Code                  11 hrs 39 mins      ███████░░░░░░░░░░░░░░░░░░   28.81 % 
+Typora                   4 hrs 28 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.05 % 
+Antigravity Desktop      4 hrs 6 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.15 % 
+LMStudio                 13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.56 % 
 
 💻 Operating System: 
-Mac                      40 hrs 16 mins      █████████████████████████   100.00 % 
+Mac                      40 hrs 28 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -145,7 +145,7 @@ Go                       1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 05/12/2026 21:46:19 UTC
+ Last Updated on 06/12/2026 21:41:16 UTC
 <!--END_SECTION:waka-->
 
 <!-- [![willianrod's wakatime stats](https://github-readme-stats.vercel.app/api/wakatime?username=lorenzoval2050)](https://github.com/anuraghazra/github-readme-stats) -->
