@@ -70,17 +70,17 @@ hobbies:
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C904%20hrs%2015%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C905%20hrs%2047%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-949%20hrs%2016%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-952%20hrs%2047%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-6.56%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 714.5 kB Used in GitHub's Storage 
+> 📦 714.6 kB Used in GitHub's Storage 
  > 
-> 🏆 3,151 Contributions in the Year 2026
+> 🏆 3,154 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -88,50 +88,6 @@ hobbies:
  > 
 > 🔑 29 Private Repositories 
  > 
-**I'm an Early 🐤** 
-
-```text
-🌞 Morning                3333 commits        ██████░░░░░░░░░░░░░░░░░░░   25.03 % 
-🌆 Daytime                8644 commits        ████████████████░░░░░░░░░   64.91 % 
-🌃 Evening                1208 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.07 % 
-🌙 Night                  132 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.99 % 
-```
-📅 **I'm Most Productive on Thursday** 
-
-```text
-Monday                   2481 commits        █████░░░░░░░░░░░░░░░░░░░░   18.63 % 
-Tuesday                  2530 commits        █████░░░░░░░░░░░░░░░░░░░░   19.00 % 
-Wednesday                2752 commits        █████░░░░░░░░░░░░░░░░░░░░   20.67 % 
-Thursday                 2843 commits        █████░░░░░░░░░░░░░░░░░░░░   21.35 % 
-Friday                   2187 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.42 % 
-Saturday                 308 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   02.31 % 
-Sunday                   216 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.62 % 
-```
-
-
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: Australia/Sydney
-
-💬 Programming Languages: 
-TypeScript               18 hrs 22 mins      ███████████░░░░░░░░░░░░░░   45.38 % 
-Other                    17 hrs 21 mins      ███████████░░░░░░░░░░░░░░   42.87 % 
-Python                   3 hrs 56 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.72 % 
-Bash                     34 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.43 % 
-SQL                      12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.51 % 
-
-🔥 Editors: 
-Codex Vscode             19 hrs 48 mins      ████████████░░░░░░░░░░░░░   48.94 % 
-VS Code                  11 hrs 39 mins      ███████░░░░░░░░░░░░░░░░░░   28.81 % 
-Typora                   4 hrs 28 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.05 % 
-Antigravity Desktop      4 hrs 6 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.15 % 
-LMStudio                 13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.56 % 
-
-💻 Operating System: 
-Mac                      40 hrs 28 mins      █████████████████████████   100.00 % 
-```
-
 **I Mostly Code in TypeScript** 
 
 ```text
@@ -145,7 +101,7 @@ Go                       1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 08/12/2026 03:25:20 UTC
+ Last Updated on 09/12/2026 00:37:05 UTC
 <!--END_SECTION:waka-->
 
 <!-- [![willianrod's wakatime stats](https://github-readme-stats.vercel.app/api/wakatime?username=lorenzoval2050)](https://github.com/anuraghazra/github-readme-stats) -->
