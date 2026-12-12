@@ -70,9 +70,9 @@ hobbies:
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C912%20hrs%2049%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C919%20hrs%201%20min-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-962%20hrs%2014%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-968%20hrs%2017%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-7.20%20million%20lines%20of%20code-blue?style=flat)
 
@@ -115,21 +115,21 @@ Sunday                   230 commits         ░░░░░░░░░░░�
 🕑︎ Time Zone: Australia/Sydney
 
 💬 Programming Languages: 
-TypeScript               16 hrs 53 mins      █████████████░░░░░░░░░░░░   51.62 % 
-Other                    13 hrs              ██████████░░░░░░░░░░░░░░░   39.76 % 
-Bash                     1 hr 8 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.50 % 
-CSS                      1 hr                █░░░░░░░░░░░░░░░░░░░░░░░░   03.08 % 
-JavaScript               22 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.12 % 
+TypeScript               16 hrs 53 mins      █████████████░░░░░░░░░░░░   53.66 % 
+Other                    11 hrs 8 mins       █████████░░░░░░░░░░░░░░░░   35.39 % 
+Bash                     1 hr 32 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.91 % 
+CSS                      1 hr 15 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.97 % 
+JavaScript               22 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.17 % 
 
 🔥 Editors: 
-Codex Vscode             19 hrs 42 mins      ███████████████░░░░░░░░░░   60.24 % 
-VS Code                  8 hrs 29 mins       ██████░░░░░░░░░░░░░░░░░░░   25.96 % 
-Typora                   3 hrs 58 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.17 % 
-Antigravity Desktop      19 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.01 % 
-Terminal                 11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.61 % 
+Codex Vscode             19 hrs 59 mins      ████████████████░░░░░░░░░   63.47 % 
+VS Code                  6 hrs 42 mins       █████░░░░░░░░░░░░░░░░░░░░   21.30 % 
+Typora                   3 hrs 34 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.38 % 
+LMStudio                 24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.29 % 
+Antigravity Desktop      16 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.89 % 
 
 💻 Operating System: 
-Mac                      32 hrs 43 mins      █████████████████████████   100.00 % 
+Mac                      31 hrs 29 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -145,7 +145,7 @@ Go                       1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 11/12/2026 07:01:48 UTC
+ Last Updated on 12/12/2026 06:58:28 UTC
 <!--END_SECTION:waka-->
 
 <!-- [![willianrod's wakatime stats](https://github-readme-stats.vercel.app/api/wakatime?username=lorenzoval2050)](https://github.com/anuraghazra/github-readme-stats) -->
