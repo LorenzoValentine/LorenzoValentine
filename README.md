@@ -88,6 +88,48 @@ hobbies:
  > 
 > 🔑 29 Private Repositories 
  > 
+**I'm an Early 🐤** 
+
+```text
+🌞 Morning                3505 commits        ██████░░░░░░░░░░░░░░░░░░░   25.07 % 
+🌆 Daytime                9062 commits        ████████████████░░░░░░░░░   64.81 % 
+🌃 Evening                1274 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.11 % 
+🌙 Night                  142 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.02 % 
+```
+📅 **I'm Most Productive on Thursday** 
+
+```text
+Monday                   2611 commits        █████░░░░░░░░░░░░░░░░░░░░   18.67 % 
+Tuesday                  2653 commits        █████░░░░░░░░░░░░░░░░░░░░   18.97 % 
+Wednesday                2845 commits        █████░░░░░░░░░░░░░░░░░░░░   20.35 % 
+Thursday                 3025 commits        █████░░░░░░░░░░░░░░░░░░░░   21.63 % 
+Friday                   2274 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.26 % 
+Saturday                 345 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   02.47 % 
+Sunday                   230 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.64 % 
+```
+
+
+📊 **This Week I Spent My Time On** 
+
+```text
+🕑︎ Time Zone: Australia/Sydney
+
+💬 Programming Languages: 
+Other                    21 hrs 4 mins       ██████████████░░░░░░░░░░░   57.04 % 
+TypeScript               9 hrs 53 mins       ███████░░░░░░░░░░░░░░░░░░   26.80 % 
+Markdown                 3 hrs 54 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.57 % 
+Bash                     1 hr 35 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.29 % 
+Python                   25 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.16 % 
+
+🔥 Editors: 
+Codex Vscode             25 hrs 58 mins      ██████████████████░░░░░░░   70.31 % 
+VS Code                  8 hrs 59 mins       ██████░░░░░░░░░░░░░░░░░░░   24.37 % 
+Typora                   1 hr 57 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.32 % 
+
+💻 Operating System: 
+Mac                      36 hrs 56 mins      █████████████████████████   100.00 % 
+```
+
 **I Mostly Code in TypeScript** 
 
 ```text
@@ -101,7 +143,7 @@ Go                       1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 19/12/2026 18:08:15 UTC
+ Last Updated on 20/12/2026 18:12:09 UTC
 <!--END_SECTION:waka-->
 
 <!-- [![willianrod's wakatime stats](https://github-readme-stats.vercel.app/api/wakatime?username=lorenzoval2050)](https://github.com/anuraghazra/github-readme-stats) -->
